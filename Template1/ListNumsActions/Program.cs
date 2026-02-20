@@ -20,7 +20,15 @@ namespace ListNumsActions
                 switch (command)
                 {
                     case "ins":
-                        //TODO
+                        if (nums.Contains(int.Parse(cmd[1])))
+                        {
+                            Console.WriteLine("Yes");
+                            Console.WriteLine(string.Join(" ", nums));
+                        }
+                        else
+                        {
+                            Console.WriteLine("No");
+                        }                     
                         break;
                     case "del":
                         //TODO
