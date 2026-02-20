@@ -20,7 +20,8 @@ namespace ListNumsActions
                 switch (command)
                 {
                     case "ins":
-                        //TODO
+                        nums.Insert(int.Parse(cmd[1]), int.Parse(cmd[2]));
+                        Console.WriteLine(string.Join(" ", nums));
                         break;
                     case "del":
                         //TODO
